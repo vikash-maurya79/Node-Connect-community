@@ -1,0 +1,6 @@
+{
+  "name": "Node-Connect",
+  "description": "Connect interviewers and interviewees through WebRTC video interviews, real-time messaging, private role-separated AI assistance, and a professional interview community.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
